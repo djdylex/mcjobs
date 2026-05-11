@@ -21,17 +21,17 @@ public class Company {
     private String description;
 
     //@JsonIgnore
-    private List<Integer> jobsIds;
+    private List<Long> jobsIds;
 
     //@JsonIgnore
-    private List<Integer> reviewIds;
+    private List<Long> reviewsIds;
 
-    public List<Integer> getReviews() {
-        return reviewIds;
+    public List<Long> getReviewsIds() {
+        return reviewsIds;
     }
 
-    public void setReviews(List<Integer> reviews) {
-        this.reviewIds = reviews;
+    public void setReviewsIds(List<Long> reviews) {
+        this.reviewsIds = reviews;
     }
 
     public Long getId() {
@@ -58,11 +58,11 @@ public class Company {
         this.description = desc;
     }
 
-    public List<Integer> getJobs() {
+    public List<Long> getJobsIds() {
         return jobsIds;
     }
 
-    public void setJobs(List<Integer> jobs) {
+    public void setJobsIds(List<Long> jobs) {
         this.jobsIds = jobs;
     }
 

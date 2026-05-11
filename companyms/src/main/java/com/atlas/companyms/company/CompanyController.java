@@ -1,4 +1,4 @@
-package com.atlas.jobapp.company;
+package com.atlas.companyms.company;
 
 import java.net.http.HttpResponse.ResponseInfo;
 import java.util.List;

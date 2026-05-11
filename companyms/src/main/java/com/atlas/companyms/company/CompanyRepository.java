@@ -1,4 +1,4 @@
-package com.atlas.jobapp.company;
+package com.atlas.companyms.company;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
